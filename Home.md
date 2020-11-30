@@ -9,7 +9,7 @@
 ## **Markdown:**
 * "#" = add a title
 * ">" = add a segment synopsis
-* "\*\*keywoard1, keyword2, etc...\*\*" = add a keyword
+* "\*\*keywoard1, keyword2, ...\*\*" = add a keyword
 
 ## Time-coded Notes for Live Calls
 If you want to use TIM to take time-coded notes during a live call, we recommend uploading the 3-hour countup timer to the media player while you take notes: https://www.youtube.com/watch?v=62cQan4o_Vc
