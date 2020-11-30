@@ -1,6 +1,6 @@
 # Welcome to the TIM wiki!
 
-## **Shortcuts:**
+## **Keyboard Shortcuts:**
 * "cmd + j" = add a timestamp 
 * "esc" = play/pause the media
 * "ctrl + [" = skip the media backward
