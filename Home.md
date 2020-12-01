@@ -1,5 +1,8 @@
 # Welcome to the TIM wiki!
 
+## **Video Demo**
+https://theirstory.aviaryplatform.com/collections/926/collection_resources/32558/index
+
 ## **Keyboard Shortcuts:**
 * "cmd/ctrl + j" = add a timestamp 
 * "esc" = play/pause the media
