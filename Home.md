@@ -1,6 +1,6 @@
 # Welcome to the TIM wiki!
 
-## **Video Demo**
+## **Video Demo of the Tool**
 https://theirstory.aviaryplatform.com/collections/926/collection_resources/32558/index
 
 ## **Keyboard Shortcuts:**
