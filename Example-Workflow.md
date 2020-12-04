@@ -1,1 +1,3 @@
 Indexing at the timecode level is a practice increasingly embraced for accessing oral histories in synchronized multimedia display systems, like OHMS and Aviary. TIM takes a new approach to building an index, using a free-form editing environment for text, combined with flexible tools for establishing timecodes. Whether for online publication, research, or both, an index can be built without any preset structures and with whatever text resources are available (e.g., existing notes, annotations, or transcripts--even imperfect ones.)
+
+![Image 1](https://github.com/C2DH/tim/blob/master/public/assets/1_bg.png)
