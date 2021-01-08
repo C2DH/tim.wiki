@@ -13,16 +13,16 @@ TIM is a browser-based tool for indexing and annotation of long-form recorded au
 
 ## Defining timecodes
 
+There are **3 types of timecodes** in TIM, all of which link to a corresponding point in the associated media file:
+
+![Timecode Types](https://github.com/C2DH/tim/raw/master/public/assets/TimecodeTypes.png)
+
+To change timecode types, place the cursor within the timecodes and press "cmd/ctrl + j". 
+
 **New timecodes** in the Notes area can be created through a specific keystroke/shortcut or by hand:
 * Type a timecode in one of these formats: **[mm:ss] or [hh:mm:ss]**
 * Insert a timecode in the Notes area reflecting the current time on the playbar: **"cmd/ctrl + j" = add timecode**
 * Insert multiple timecodes  preceding the current playbar time in the Notes area: **"cmd/ctrl + shift + j" = add 4 timecodes**
- 
-There are **3 types of timecodes**, all of which link to a corresponding point in the associated media file:
-
-![Timecode Types](https://github.com/C2DH/tim/raw/master/public/assets/TimecodeTypes.png)
-
-To change timecode types, place the cursor within the timecodes and press "cmd/ctrl + j".  
 
 ## Media control shortcuts 
 
