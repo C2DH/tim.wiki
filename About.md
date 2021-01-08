@@ -11,6 +11,8 @@ Word-for-word transcripts were once the only way to work with recorded oral hist
 * Indexing allows for improved access to specific themes across interviews / collections
 * An index favors the use of practical, meaningful labeling rather than language that is strictly literal 
 * An index provides summarizing text, more readable than a transcript
+* Indexing can make more interviews publically accessible with fewer resources compared to traditional transcript approaches 
+* Indexing is a high impact process for interview analysis in pedagogical applications 
 
 # Output formats
 
