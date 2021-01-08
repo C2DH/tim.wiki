@@ -44,4 +44,8 @@ Markdown is a predefined set of characters and rules used to assign words and li
 * SYNOPSIS = ">"
 * KEYWORDS = "[two asterisks]keyword1, keyword2, etc.[two asterisks]"
 
+Markdown as it appears in TIM:
+
+![Markdown in TIM](https://github.com/C2DH/tim/raw/master/public/assets/MarkdownTIM.png)
+
 The Preview screen can be used to check the content of the 4 fields before exporting them as a structured timecode index.
