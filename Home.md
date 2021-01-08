@@ -24,6 +24,9 @@ To change timecode types, place the cursor within the timecodes and press "cmd/c
 * Insert a timecode in the Notes area reflecting the current time on the playbar: **"cmd/ctrl + j" = add timecode**
 * Insert multiple timecodes  preceding the current playbar time in the Notes area: **"cmd/ctrl + shift + j" = add 4 timecodes**
 
+![Timecode Umbrella](https://github.com/C2DH/tim/raw/master/public/assets/TimecodeUmbrella.png)
+
+
 ## Media control shortcuts 
 
 Media shortcuts/keystrokes are helpful when simultaneously listening to a recording and taking notes, allowing the user to control the player without moving the cursor out of the Notes area:
