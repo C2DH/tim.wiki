@@ -19,9 +19,8 @@ TIM is a browser-based tool for indexing and annotation of long-form recorded au
 * Insert multiple timecodes  preceding the current playbar time in the Notes area: **"cmd/ctrl + shift + j" = add 4 timecodes**
  
 There are **3 types of timecodes**, all of which link to a corresponding point in the associated media file:
-* **General timecode** = [hh:mm:ss] (formatted with square brackets, highlighted blue, and 4 or 6 time digits.)
-* **Section break timecode (“Official” index timecode)** = [hh:mm:ss] (placed on its own line, no spaces before or after)
-* **Ambiguous timecode** = some time digits recognized but not formatted as [mm:ss] or [hh:mm:ss], e.g. "m:ss]"
+
+![Timecode Types](https://github.com/C2DH/tim/raw/master/public/assets/TimecodeTypes.png)
 
 To change timecode types, place the cursor within the timecodes and press "cmd/ctrl + j".  
 
