@@ -34,7 +34,7 @@ Media shortcuts/keystrokes are helpful when simultaneously listening to a record
 * "ctrl + [" = skip the media backward
 * "ctrl + ]" = skip the media forward
 
-The skip forward or back increment (in seconds) can be adjusted in “Settings”. 
+The skip forward or back increment (in seconds) can be adjusted in “Settings”. Note that for these functions, the modifier key is "control" on both Macs and PCs.
 
 ## Markdown for indexing fields
 Markdown is a predefined set of characters and rules used to assign words and lines in the TIM Notes to specific metadata fields for an external timecode index (i.e., timecodes, titles, synopses, and keywords). 
