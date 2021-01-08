@@ -44,7 +44,7 @@ Markdown is a predefined set of characters and rules used to assign words and li
 * SYNOPSIS = ">"
 * KEYWORDS = "[two asterisks]keyword1, keyword2, etc.[two asterisks]"
 
-Markdown as it appears in TIM:
+Markdown as it appears in the TIM Notes Area:
 
 ![Markdown in TIM](https://github.com/C2DH/tim/raw/master/public/assets/MarkdownTIM.png)
 
