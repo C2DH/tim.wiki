@@ -49,3 +49,6 @@ Markdown as it appears in the TIM Notes Area:
 ![Markdown in TIM](https://github.com/C2DH/tim/raw/master/public/assets/MarkdownTIM.png)
 
 The Preview screen can be used to check the content of the 4 fields before exporting them as a structured timecode index.
+
+## Time-coded notes for live calls
+If you want to use TIM to take time-coded notes during a live call, we recommend uploading the 3-hour count-up timer to the media player while you take notes: https://www.youtube.com/watch?v=62cQan4o_Vc
