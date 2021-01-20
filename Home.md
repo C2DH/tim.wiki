@@ -3,10 +3,10 @@
 TIM is a browser-based tool for indexing and annotation of long-form recorded audio or video files. Ideal for working with oral history interviews, TIM’s multimedia editing environment links in-text timecodes to corresponding points in a media file for access to the nearest second. As a note-taking tool with timecodes, users can identify and recall specific media content for future listening/watching. TIM’s “Notes” workspace can be formulated into structured fields (i.e., timecodes, titles, synopses, and keywords) and then imported for display in a timecode index environment like [OHMS](https://www.oralhistoryonline.org/) and [Aviary](https://www.aviaryplatform.com/). TIM facilitates a level of annotation and indexing that can be used for individual interviews or whole collections, by non-technical users or professional archivists, and for private use or public consumption.
 
 # Keyboard Shortcuts
-esc = play/pause media
-ctrl/cmd + j = add timecode
-ctrl + ] = skip media forward
-ctrl + [ = skip media backward
+* esc = play/pause media
+* ctrl/cmd + j = add timecode
+* ctrl + ] = skip media forward
+* ctrl + [ = skip media backward
 
 # Helpful Links
 * A brief overview of what TIM does: [TIM Intro](https://www.c2dh.uni.lu/thinkering/timecode-indexing-module-creating-multimedia-access-oral-history)
